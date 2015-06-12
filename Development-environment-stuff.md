@@ -1,6 +1,6 @@
 ## IDE
 
-Good python IDE for free: [PyCharm](http://www.jetbrains.com/pycharm)
+Good Python IDE for free: [PyCharm](http://www.jetbrains.com/pycharm)
 
 ## Tipps for Ubuntu
 
