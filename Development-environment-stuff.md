@@ -6,7 +6,7 @@ Good Python IDE for free: [PyCharm](http://www.jetbrains.com/pycharm)
 
 ### Install SoundCloud Python Wrapper
 
-1. `sudo apt-get install python-dev`
-2. `sudo apt-get install python-pip`
-3. `sudo pip install soundcloud`
+`sudo apt-get install python-dev`
+`sudo apt-get install python-pip`
+`sudo pip install soundcloud`
 
