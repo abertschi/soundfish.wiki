@@ -2,7 +2,7 @@
 
 Good Python IDE for free: [PyCharm](http://www.jetbrains.com/pycharm)
 
-## Tipps for Ubuntu
+## Hints for Ubuntu
 
 ### Install SoundCloud Python Wrapper for Python 2.x
 
