@@ -13,7 +13,7 @@ The following approach should be promising:
 * Use the [SilicaWebView](https://sailfishos.org/develop/docs/silica/qml-sailfishsilica-silicawebview.html/) to render `client.authorize_url` 
 * Implement a handler for the signal `onNavigationRequested`
 
-```
+``` JavaScript
 onNavigationRequested: {
     if (request.url !== 'http://localhost') {
         request.action = WebView.AcceptRequest; 
